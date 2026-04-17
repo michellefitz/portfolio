@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio
 
-## Getting Started
+Personal portfolio site. Next.js, TypeScript, Tailwind CSS.
 
-First, run the development server:
+**Live:** https://portfolio-gamma-eight-uprmmsu2m9.vercel.app
+
+## Running locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Updating content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Add a project
 
-## Learn More
+1. Add a markdown file to `content/projects/`:
 
-To learn more about Next.js, take a look at the following resources:
+```markdown
+---
+title: "Project Name"
+subtitle: "One-line description"
+thumbnail: "/images/projects/your-image.png"
+tags: ["Tag1", "Tag2"]
+date: "2026-04"
+status: "shipped"
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Your writeup here. Use regular markdown for paragraphs, images, links.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+![Screenshot](/images/projects/screenshot.png)
+```
 
-## Deploy on Vercel
+2. Add your thumbnail and any images to `public/images/projects/`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Push to `main` -- Vercel auto-deploys.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Status options:** `shipped`, `in progress`, `exploration`
+
+**Optional fields:** `url` (link to live project)
+
+### Update your links
+
+Edit `src/app/page.tsx` -- fill in your real LinkedIn URL and email address in the bottom links section.
+
+### Writing page
+
+The `/writing` page auto-pulls from your Substack RSS feed. New posts appear within an hour of publishing. No action needed.
+
+## Deployment
+
+Pushes to `main` on GitHub trigger automatic Vercel deployments. No manual deploy step required.
