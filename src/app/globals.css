@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #F5F5F5;
+  --color-surface: #FFFFFF;
+  --color-border: #E8E8E8;
+  --color-border-hover: #CCCCCC;
+  --color-primary: #1A1A1A;
+  --color-secondary: #999999;
+
+  --font-serif: var(--font-dm-serif), "Georgia", serif;
+  --font-body: var(--font-space-grotesk), "DM Sans", system-ui, sans-serif;
+  --font-mono: var(--font-space-mono), "JetBrains Mono", monospace;
+}
