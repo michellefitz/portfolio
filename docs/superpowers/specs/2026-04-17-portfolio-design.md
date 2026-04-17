@@ -27,7 +27,7 @@ A personal portfolio site for Michelle Fitzpatrick, a product manager showcasing
 
 | Role | Font | Weight | Size/Style |
 |------|------|--------|------------|
-| Name / page titles | DM Serif Display | 400 | Display sizes |
+| Name / page titles | DM Serif Display | 400 | 36px (page titles), 48px (home hero) |
 | Body / project titles | Space Grotesk | 300, 400 | 14-16px |
 | Nav / labels / metadata | Space Mono | 400 | 10-11px, ALL CAPS, letter-spacing 0.06-0.08em |
 
