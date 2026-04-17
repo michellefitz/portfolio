@@ -19,6 +19,7 @@ export type Project = {
 };
 
 export function getAllProjects(): Omit<Project, "content">[] {
+  if (!fs.existsSync(projectsDir)) return [];
   const files = fs.readdirSync(projectsDir).filter((f) => f.endsWith(".md"));
 
   const projects = files.map((filename) => {
@@ -64,6 +65,7 @@ export async function getProject(slug: string): Promise<Project | null> {
 }
 
 export function getAllProjectSlugs(): string[] {
+  if (!fs.existsSync(projectsDir)) return [];
   return fs
     .readdirSync(projectsDir)
     .filter((f) => f.endsWith(".md"))

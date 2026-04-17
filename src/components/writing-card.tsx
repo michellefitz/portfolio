@@ -24,10 +24,8 @@ export function WritingCard({ title, date, coverImage, link }: Props) {
             className="w-full h-full object-cover"
           />
         </div>
-      ) : (
-        <div className="aspect-[16/10]" />
-      )}
-      <div className="p-4">
+      ) : null}
+      <div className={coverImage ? "p-4" : "p-6"}>
         <h3 className="font-body text-sm text-primary inline-flex items-center gap-1.5">
           {title}
           <ArrowUpRight
