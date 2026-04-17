@@ -13,11 +13,11 @@ export function Nav() {
   const pathname = usePathname();
 
   return (
-    <nav className="flex items-center justify-between px-8 py-6 max-w-5xl mx-auto">
+    <nav className="flex items-center justify-between px-6 sm:px-8 py-6 max-w-5xl mx-auto">
       <Link href="/" className="font-serif text-xl text-primary no-underline">
         Michelle Fitzpatrick
       </Link>
-      <div className="flex gap-6">
+      <div className="flex gap-4 sm:gap-6">
         {links.map(({ href, label }) => {
           const isActive =
             href === "/#about"
