@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Serif_Display, Space_Grotesk, Space_Mono } from "next/font/google";
+import { Nav } from "@/components/nav";
 import "./globals.css";
 
 const dmSerif = DM_Serif_Display({
@@ -38,7 +39,8 @@ export default function RootLayout({
       className={`${dmSerif.variable} ${spaceGrotesk.variable} ${spaceMono.variable}`}
     >
       <body className="bg-page text-primary font-body antialiased">
-        {children}
+        <Nav />
+        <main>{children}</main>
       </body>
     </html>
   );
