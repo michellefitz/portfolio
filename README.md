@@ -42,6 +42,19 @@ Your writeup here. Use regular markdown for paragraphs, images, links.
 
 **Optional fields:** `url` (link to live project)
 
+### Write-up format
+
+Loosely consistent, not rigid. Four short sections, `##` headings, in this order:
+
+| Section | What it answers |
+|---|---|
+| `## The problem` | What was annoying, missing, or worth finding out. If it was curiosity rather than a problem, say that. |
+| `## How I built it` | The approach, the tools, the order things happened in. What was quick, what wasn't. |
+| `## What it does` | What it is and how it works, from the user's side. Screenshots go here. |
+| `## What I took away` | The one or two things worth knowing afterwards — including why it's not released, if it isn't. |
+
+Keep it to a few paragraphs. Drop a section if there's nothing to say in it. `pokemon-dodge.md` and `flight-timeline.md` are the reference examples.
+
 ### Update your links
 
 Edit `src/app/page.tsx` -- fill in your real LinkedIn URL and email address in the bottom links section.
