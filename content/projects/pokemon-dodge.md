@@ -8,28 +8,20 @@ date: "2026-05"
 status: "shipped"
 ---
 
-## The problem
+If you want to have fun learning how to build with AI, just make games. This is my favourite one I've made.
 
-There wasn't one. I'd seen a few posts on X about face and hand tracking running in the browser and wanted to know how hard it actually was. A game was the excuse to find out.
+It started because I wanted to know how hard face and hand tracking would be in a browser. I'd seen a few interesting posts about it on X, researched the options with Claude, found MediaPipe, and had a proof of concept working in fifteen minutes. Once it worked, I decided to build a whole game with it.
 
-## How I built it
+It's a Pokémon-themed Space Invaders. You move your head to dodge incoming Pokéballs and raise an open hand to fire back. No keyboard, no mouse — the webcam is the controller. If you ever played Wii Sports you know why this is fun. You're ducking around going pew pew pew with your hands, and it's only slightly ridiculous.
 
-I researched the options with Claude and landed on MediaPipe, which runs face mesh and hand tracking locally via WebAssembly. A proof of concept — move your head, a thing on screen moves — took about fifteen minutes. Once that worked, it was obviously going to become a game.
-
-Head tracking came first, for dodging. Then hand tracking for firing. Then everything that makes a game a game: scoring, enemies and items, difficulty pacing, a Pokémon evolution system, a leaderboard, and an onboarding flow so people could learn the controls without being told. Music and sound effects came from Suno, and made it feel far more legitimate than it had any right to.
-
-Vanilla JS and the Canvas API, built with Vite, deployed on Vercel from GitHub.
-
-## What it does
-
-It's a Pokémon-themed Space Invaders. You move your head to dodge incoming Pokéballs and raise an open hand to fire back. No keyboard, no mouse — the webcam is the controller. If you've played Wii Sports you know why this is fun: you're ducking about going pew pew pew with your hands, and it's only slightly ridiculous.
-
-Head tracking was too hard to control on a phone, so the mobile version uses touch controls and plays like a small handheld game. It's better on desktop.
+Once the head tracking worked, the fun part started. I layered in hand tracking for firing, then built out everything else: the scoring system, a list of enemies and items to collect, difficulty pacing, a Pokémon evolution system, a leaderboard, and an onboarding flow to teach people the controls. Making the music and sound effects in Suno was fun in itself, and made the whole thing feel far more legit to play.
 
 ![Pokémon Dodge](/images/projects/pokemon-dodge-detail.png)
 
-## What I took away
+The other good thing about simple games is that people will actually try them. I shared it with friends and within minutes they were competing on the leaderboard and telling me what sucked. One of them managed to hack the leaderboard to claim first place — play through and you might work out who — so I also learned how to patch my first security vulnerability.
 
-Simple games get played. I shared it with friends and within minutes they were competing on the leaderboard and telling me what was bad about it. One of them hacked the leaderboard to take first place, which is how I came to patch my first security vulnerability.
+On mobile the head tracking turned out to be too hard to control, so I switched to touch controls there and it plays like a fun handheld game. It's still better on desktop.
 
-If you're stuck for a project idea, make a dumb game. It's the fastest way I've found to learn a new technology, because you want to keep going.
+I'd encourage anyone stuck for a product idea to make a simple dumb game and play with all the tools out there. It's a fun way to learn new technologies, and you'll actually finish it.
+
+**Tech stack:** Vanilla JS, Canvas API, MediaPipe Face Mesh + Hands (running locally via WebAssembly), Vite, Suno for music, deployed on Vercel from GitHub.

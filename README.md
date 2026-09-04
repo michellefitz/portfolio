@@ -42,18 +42,20 @@ Your writeup here. Use regular markdown for paragraphs, images, links.
 
 **Optional fields:** `url` (link to live project)
 
-### Write-up format
+### Write-up style
 
-Loosely consistent, not rigid. Four short sections, `##` headings, in this order:
+**Write it as prose, not a form.** A few paragraphs that read like you telling someone about it. `pokemon-dodge.md` and `flight-timeline.md` are the reference examples.
 
-| Section | What it answers |
-|---|---|
-| `## The problem` | What was annoying, missing, or worth finding out. If it was curiosity rather than a problem, say that. |
-| `## How I built it` | The approach, the tools, the order things happened in. What was quick, what wasn't. |
-| `## What it does` | What it is and how it works, from the user's side. Screenshots go here. |
-| `## What I took away` | The one or two things worth knowing afterwards — including why it's not released, if it isn't. |
+Across those paragraphs, cover roughly:
 
-Keep it to a few paragraphs. Drop a section if there's nothing to say in it. `pokemon-dodge.md` and `flight-timeline.md` are the reference examples.
+- what the problem was, or what you were curious about
+- what you built, and how it works
+- what you learned on the way
+- what you'd take away from it — including why it isn't released, if it isn't
+
+**Don't turn those into headings.** A page that runs `## The problem` / `## How I built it` reads like a filled-in template, and every project ends up looking identical. Let the writing flow and cover them in whatever order the story wants.
+
+Two things that are fine to keep consistent: a screenshot part-way through, and a short bold **Tech stack:** line at the end where it's worth naming.
 
 ### Update your links
 
